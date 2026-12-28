@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>em bé bakes — Burnt Cheesecake, Tiramisu, Cookie &amp; Yaourt · Quận 3</title>
+  <meta name="description" content="em bé bakes — Tiệm bánh homebake nhỏ xinh tại 414/43A CMT8, P.11, Q.3, TP.HCM. Chuyên Burnt Cheesecake, Tiramisu, Cookie và Yaourt nhà làm ít ngọt mỗi ngày." />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Pill Navigation -->
+  <header class="floating-header" id="top">
+    <div class="nav-pill-bar">
+      <a href="#top" class="brand-lockup" aria-label="em bé bakes trang chủ">
+        <img src="assets/images/logo.jpg" alt="Logo em bé bakes" class="nav-logo" />
+        <span class="nav-brand-text">em bé bakes</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#four-pillars">4 Món Tủ</a>
+        <a href="#menu">Thực Đơn</a>
+        <a href="#how-to-order">Cách Đặt</a>
+        <a href="#visit-us">Ghé Tiệm</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.instagram.com/embes_bakes?cnvx=eXhxdG92ZGs5YXFl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-ig-btn"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span>@embes_bakes</span>
+        </a>
+        <button type="button" class="nav-order-btn" id="openCartBtn" aria-label="Mở giỏ bánh">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7Z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span>Giỏ bánh</span>
+          <span class="cart-count-pill" id="navCartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Centered Editorial Poster Hero + 3-Photo Arch Collage -->
+    <section class="atelier-hero">
+      <div class="container">
+        <div class="hero-center-copy">
+          <div class="hero-location-pill">
+            <span class="blossom-dot">✿</span>
+            <span>Tiệm bánh nhỏ tại 414/43A CMT8, P.11, Q.3</span>
+            <span class="blossom-dot">✿</span>
+          </div>
+
+          <h1 class="atelier-title">
+            Bánh nhà làm,<br />
+            <span class="title-italic-accent">ngọt dịu &amp; ấm lòng</span> mỗi ngày.
+          </h1>
+
+          <p class="atelier-subtitle">
+            Góc bếp nhỏ của <strong>em bé bakes</strong> chỉ làm thật trọn vẹn 4 món tủ:
+            <strong>Burnt Cheesecake</strong> mềm tan, <strong>Tiramisu</strong> béo mịn,
+            <strong>Cookie</strong> ấm thơm mùi bơ và <strong>Yaourt</strong> ủ men thanh mát.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn-berry">Xem thực đơn hôm nay</a>
+            <a
+              href="https://www.instagram.com/embes_bakes?cnvx=eXhxdG92ZGs5YXFl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-blush"
+            >
+              Nhắn Instagram @embes_bakes
+            </a>
+          </div>
+        </div>
+
+        <!-- Staggered 3-Photo Arch Gallery -->
+        <div class="hero-arch-gallery">
+          <figure class="arch-card arch-side">
+            <div class="arch-img-frame">
+              <img src="assets/images/tiramisu-classic.jpg" alt="Tiramisu Mascarpone nhà em bé bakes" />
+            </div>
+            <figcaption>
+              <strong>Tiramisu Mascarpone</strong>
+              <span>Kem béo mịn · Cà phê espresso</span>
+            </figcaption>
+          </figure>
+
+          <figure class="arch-card arch-center">
+            <div class="arch-tag">Nướng mới mỗi ngày</div>
+            <div class="arch-img-frame">
+              <img src="assets/images/hero-bakery.jpg" alt="Basque Burnt Cheesecake phủ dâu tại em bé bakes" />
+            </div>
+            <figcaption>
+              <strong>Basque Burnt Cheesecake</strong>
+              <span>Cháy cạnh thơm caramel · Ruột mềm tan</span>
+            </figcaption>
+          </figure>
+
+          <figure class="arch-card arch-side">
+            <div class="arch-img-frame">
+              <img src="assets/images/cookie-choc.jpg" alt="Soft-Baked Cookie sô-cô-la chảy tại em bé bakes" />
+            </div>
+            <figcaption>
+              <strong>Cookie &amp; Yaourt Nhà Làm</strong>
+              <span>Mẻ nướng ấm bơ · Hũ ủ men thanh mát</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Signature Category Bento Strip -->
+    <section class="pillars-section" id="four-pillars" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-intro-row">
+          <div>
+            <span class="section-kicker">4 MÓN TỦ CỦA TIỆM</span>
+            <h2 id="pillars-heading" class="section-heading">Chọn dòng bánh bạn đang thèm</h2>
+          </div>
+          <p class="section-side-note">Chạm vào từng mục để lọc nhanh thực đơn bên dưới.</p>
+        </div>
+
+        <div class="pillars-bento" id="pillarsBento">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutique Menu Showcase -->
+    <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="menu-top-bar">
+          <div class="menu-title-wrap">
+            <span class="section-kicker">THỰC ĐƠN EM BÉ BAKES</span>
+            <h2 id="menu-heading" class="section-heading">Làm tươi từng mẻ nhỏ mỗi ngày</h2>
+          </div>
+
+          <div class="menu-search-pill" role="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Tìm cheesecake, tiramisu, cookie, yaourt..."
+              aria-label="Tìm món bánh"
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Xóa tìm kiếm" hidden>&times;</button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills-row">
+          <div class="category-tabs" id="categoryTabs" role="tablist">
+            <button type="button" class="category-tab active" data-category="all" role="tab" aria-selected="true">
+              Tất cả <span class="tab-count" id="countAll"></span>
+            </button>
+            <button type="button" class="category-tab" data-category="burnt-cheesecake" role="tab" aria-selected="false">
+              Burnt Cheesecake
+            </button>
+            <button type="button" class="category-tab" data-category="tiramisu" role="tab" aria-selected="false">
+              Tiramisu
+            </button>
+            <button type="button" class="category-tab" data-category="cookie" role="tab" aria-selected="false">
+              Cookie
+            </button>
+            <button type="button" class="category-tab" data-category="yaourt" role="tab" aria-selected="false">
+              Yaourt
+            </button>
+          </div>
+          <p class="menu-result-summary" id="menuResultSummary"></p>
+        </div>
+
+        <!-- Menu Cards Container -->
+        <div id="menuSectionsContainer" class="boutique-menu-stack">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="emptySearchState" class="empty-search-card" hidden>
+          <h3>Chưa tìm thấy món bánh này rồi</h3>
+          <p>Bạn thử tìm <strong>burnt cheesecake</strong>, <strong>tiramisu</strong>, <strong>cookie</strong> hoặc <strong>yaourt</strong> nhé!</p>
+          <button type="button" id="resetFiltersBtn" class="btn-berry">Xem lại toàn bộ 4 mục</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Ordering Guide Band -->
+    <section class="steps-section" id="how-to-order" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="steps-shell">
+          <div class="steps-header">
+            <span class="section-kicker">CÁCH ĐẶT BÁNH NHANH</span>
+            <h2 id="steps-heading" class="section-heading">3 bước nhỏ để rước bánh về nhà</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <h3>Thêm nhiều món vào giỏ</h3>
+              <p>Chọn thoải mái từ 4 mục Burnt Cheesecake, Tiramisu, Cookie và Yaourt rồi bấm <strong>+ Thêm</strong> để gom chung vào một đơn.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <h3>Xem trước &amp; Copy đơn</h3>
+              <p>Mở <strong>Giỏ bánh</strong> để kiểm tra tổng tiền, thêm ghi chú (nến, thiệp, giờ giao) và xem trước đúng đoạn tin nhắn đơn hàng.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <h3>Dán vào IG @embes_bakes</h3>
+              <p>Bấm 1 nút để copy đơn và mở Instagram, dán gửi tụi mình rồi chờ giao tận nơi hoặc ghé 414/43A CMT8, P.11, Q.3 lấy bánh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Split-Card Visit Us & Map Section -->
+    <section class="visit-section" id="visit-us" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-info-card">
+            <div class="visit-brand-head">
+              <img src="assets/images/logo.jpg" alt="Logo em bé bakes" class="visit-logo" />
+              <div>
+                <span class="section-kicker">GHÉ BẾP NHỎ</span>
+                <h2 id="visit-heading" class="visit-title">em bé bakes</h2>
+              </div>
+            </div>
+
+            <p class="visit-lead">
+              Nhắn trước qua Instagram để tụi mình giữ phần bánh tươi trong ngày hoặc chuẩn bị hộp quà xinh xắn cho bạn nhé!
+            </p>
+
+            <div class="visit-detail-list">
+              <div class="visit-detail-item">
+                <span class="detail-label">Địa chỉ</span>
+                <strong>414/43A Cách Mạng Tháng 8, Phường 11, Quận 3, TP.HCM</strong>
+              </div>
+              <div class="visit-detail-item">
+                <span class="detail-label">Giờ mở cửa</span>
+                <strong>10:00 – 20:00 hàng ngày</strong>
+              </div>
+              <div class="visit-detail-item">
+                <span class="detail-label">Instagram đặt bánh</span>
+                <a
+                  href="https://www.instagram.com/embes_bakes?cnvx=eXhxdG92ZGs5YXFl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="visit-ig-link"
+                >
+                  @embes_bakes &nearr;
+                </a>
+              </div>
+            </div>
+
+            <div class="visit-actions">
+              <a
+                href="https://www.instagram.com/embes_bakes?cnvx=eXhxdG92ZGs5YXFl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-berry"
+              >
+                Nhắn Instagram đặt bánh
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=414%2F43A+C%C3%A1ch+M%E1%BA%A1ng+Th%C3%A1ng+8,+Ph%C6%B0%E1%BB%9Dng+11,+Qu%E1%BA%ADn+3,+TP.HCM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline-berry"
+              >
+                Mở Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-map-card">
+            <iframe
+              title="Bản đồ em bé bakes - 414/43A Cách Mạng Tháng 8, Phường 11, Quận 3, TP.HCM"
+              src="https://www.google.com/maps?q=414/43A+C%C3%A1ch+M%E1%BA%A1ng+Th%C3%A1ng+8,+Ph%C6%B0%E1%BB%9Dng+11,+Qu%E1%BA%ADn+3,+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Airy Footer -->
+  <footer class="mini-footer">
+    <div class="container mini-footer-inner">
+      <div class="mini-footer-brand">
+        <img src="assets/images/logo.jpg" alt="" class="mini-footer-logo" />
+        <span><strong>em bé bakes</strong> · 414/43A CMT8, P.11, Q.3, TP.HCM</span>
+      </div>
+      <div class="mini-footer-links">
+        <a href="#burnt-cheesecake">Burnt Cheesecake</a>
+        <a href="#tiramisu">Tiramisu</a>
+        <a href="#cookie">Cookie</a>
+        <a href="#yaourt">Yaourt</a>
+      </div>
+      <p class="mini-footer-copy">© <span id="currentYear"></span> em bé bakes</p>
+    </div>
+  </footer>
+
+  <!-- Product / Order Modal -->
+  <div class="modal-backdrop" id="orderModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close-btn" id="closeModalBtn" aria-label="Đóng cửa sổ">&times;</button>
+
+      <div id="modalProductContent" class="modal-product-view" hidden>
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-details">
+          <span class="modal-category-pill" id="modalCategory"></span>
+          <h3 id="modalTitle" class="modal-title"></h3>
+          <p class="modal-variant" id="modalVariant"></p>
+          <p class="modal-price" id="modalPrice"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-qty-row">
+            <label for="modalQty">Số lượng</label>
+            <div class="qty-stepper">
+              <button type="button" id="qtyMinusBtn" aria-label="Giảm số lượng">−</button>
+              <input type="number" id="modalQty" value="1" min="1" max="20" readonly />
+              <button type="button" id="qtyPlusBtn" aria-label="Tăng số lượng">+</button>
+            </div>
+          </div>
+
+          <div class="modal-note-wrap">
+            <label for="modalNote">Ghi chú (nến, thiệp, giờ nhận bánh...)</label>
+            <input type="text" id="modalNote" placeholder="VD: Ghi thiệp chúc mừng, nhận lúc 16h..." />
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" id="addToCartFromModalBtn" class="modal-ig-primary">
+              Thêm vào giỏ bánh · <span id="modalSubtotal">0 đ</span>
+            </button>
+            <p class="modal-helper-text">Bạn có thể thêm nhiều món rồi gửi gộp 1 lần qua Instagram @embes_bakes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer" hidden aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="drawer-header">
+        <div>
+          <h2 id="cartDrawerTitle" class="drawer-title">Giỏ bánh của bạn</h2>
+          <p class="drawer-sub" id="cartItemCountText">Chưa có món nào trong giỏ</p>
+        </div>
+        <button type="button" class="drawer-close-btn" id="closeCartBtn" aria-label="Đóng giỏ bánh">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div id="cartEmptyState" class="cart-empty">
+          <div class="cart-empty-icon">✿</div>
+          <h3>Giỏ bánh đang trống</h3>
+          <p>Chọn thêm Burnt Cheesecake, Tiramisu, Cookie hoặc Yaourt để tạo đơn gửi qua Instagram nhé!</p>
+          <button type="button" id="browseMenuFromCartBtn" class="btn-berry">Xem thực đơn ngay</button>
+        </div>
+
+        <div id="cartFilledState" hidden>
+          <ul class="cart-items-list" id="cartItemsList"></ul>
+
+          <div class="cart-note-box">
+            <label for="cartGlobalNote">Ghi chú đơn hàng (giờ nhận, địa chỉ giao, viết thiệp...)</label>
+            <textarea id="cartGlobalNote" rows="2" placeholder="VD: Giao lúc 15h chiều nay, tặng kèm nến nhỏ nhé..."></textarea>
+          </div>
+
+          <div class="cart-preview-box">
+            <div class="cart-preview-head">
+              <span>Xem trước tin nhắn sẽ gửi cho @embes_bakes</span>
+              <button type="button" id="copyOnlyBtn" class="copy-only-link">Copy nhanh</button>
+            </div>
+            <pre id="orderMessagePreview" class="order-message-preview"></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer-footer" id="cartDrawerFooter" hidden>
+        <div class="cart-total-row">
+          <span>Tạm tính</span>
+          <strong id="cartTotalPrice">0 đ</strong>
+        </div>
+        <button type="button" id="checkoutIgBtn" class="modal-ig-primary">
+          Copy đơn &amp; Mở Instagram @embes_bakes
+        </button>
+        <p class="drawer-feedback" id="drawerCopyFeedback">
+          Bấm nút trên để tự động copy đơn hàng, sau đó dán (Paste) vào tin nhắn Instagram.
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Floating Bottom Cart Bar -->
+  <button type="button" class="floating-cart-bar" id="floatingCartBar" hidden>
+    <div class="floating-cart-left">
+      <span class="floating-cart-badge" id="floatingCartCount">0</span>
+      <span>Xem giỏ bánh</span>
+    </div>
+    <div class="floating-cart-right">
+      <strong id="floatingCartTotal">0 đ</strong>
+      <span>Đặt qua IG &rarr;</span>
+    </div>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/menu.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
