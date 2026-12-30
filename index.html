@@ -92,32 +92,32 @@
         <div class="hero-arch-gallery">
           <figure class="arch-card arch-side">
             <div class="arch-img-frame">
-              <img src="assets/images/tiramisu-classic.jpg" alt="Tiramisu Mascarpone nhà em bé bakes" />
+              <img src="assets/images/products/bc-tiramisu.jpg" alt="Tiramisu Burnt Cheesecake nhà em bé bakes" />
             </div>
             <figcaption>
-              <strong>Tiramisu Mascarpone</strong>
-              <span>Kem béo mịn · Cà phê espresso</span>
+              <strong>Tiramisu &amp; Burnt Cheesecake</strong>
+              <span>Kem béo mịn · Cà phê thơm dịu</span>
             </figcaption>
           </figure>
 
           <figure class="arch-card arch-center">
             <div class="arch-tag">Nướng mới mỗi ngày</div>
             <div class="arch-img-frame">
-              <img src="assets/images/hero-bakery.jpg" alt="Basque Burnt Cheesecake phủ dâu tại em bé bakes" />
+              <img src="assets/images/products/bc-strawberry-garden.jpg" alt="Strawberry Garden Burnt Cheesecake tại em bé bakes" />
             </div>
             <figcaption>
-              <strong>Basque Burnt Cheesecake</strong>
-              <span>Cháy cạnh thơm caramel · Ruột mềm tan</span>
+              <strong>Strawberry Garden Burnt Cheesecake</strong>
+              <span>Cháy cạnh thơm caramel · Phủ dâu tây tươi</span>
             </figcaption>
           </figure>
 
           <figure class="arch-card arch-side">
             <div class="arch-img-frame">
-              <img src="assets/images/cookie-choc.jpg" alt="Soft-Baked Cookie sô-cô-la chảy tại em bé bakes" />
+              <img src="assets/images/products/ck-mix-box-5.jpg" alt="Mix Box 5 Bánh Cookies tại em bé bakes" />
             </div>
             <figcaption>
-              <strong>Cookie &amp; Yaourt Nhà Làm</strong>
-              <span>Mẻ nướng ấm bơ · Hũ ủ men thanh mát</span>
+              <strong>Cookies &amp; Yogurt Nhà Làm</strong>
+              <span>Mix 5 vị cookie · Sữa chua ủ men mát mịn</span>
             </figcaption>
           </figure>
         </div>
@@ -179,10 +179,10 @@
               Tiramisu
             </button>
             <button type="button" class="category-tab" data-category="cookie" role="tab" aria-selected="false">
-              Cookie
+              Cookies
             </button>
             <button type="button" class="category-tab" data-category="yaourt" role="tab" aria-selected="false">
-              Yaourt
+              Yogurt
             </button>
           </div>
           <p class="menu-result-summary" id="menuResultSummary"></p>
@@ -191,6 +191,18 @@
         <!-- Menu Cards Container -->
         <div id="menuSectionsContainer" class="boutique-menu-stack">
           <!-- Populated by app.js -->
+        </div>
+
+        <!-- Accessories Strip -->
+        <div class="accessories-strip" id="accessoriesStrip" aria-label="Phụ kiện đi kèm">
+          <div class="accessories-head">
+            <div>
+              <span class="section-kicker">PHỤ KIỆN ĐI KÈM</span>
+              <h3 class="accessories-title">Thêm nến, tag sinh nhật hoặc hộp giấy</h3>
+            </div>
+            <p class="accessories-sub">Bấm để thêm nhanh vào giỏ bánh</p>
+          </div>
+          <div class="accessories-pills" id="accessoriesGrid"></div>
         </div>
 
         <!-- Empty Search State -->
@@ -338,6 +350,11 @@
           <p class="modal-price" id="modalPrice"></p>
           <p class="modal-desc" id="modalDesc"></p>
 
+          <div class="modal-options-wrap" id="modalOptionsWrap" hidden>
+            <span class="modal-options-label">Chọn kích cỡ / trọng lượng</span>
+            <div class="modal-options-grid" id="modalOptionsGrid"></div>
+          </div>
+
           <div class="modal-qty-row">
             <label for="modalQty">Số lượng</label>
             <div class="qty-stepper">
@@ -384,6 +401,11 @@
 
         <div id="cartFilledState" hidden>
           <ul class="cart-items-list" id="cartItemsList"></ul>
+
+          <div class="cart-addons-box">
+            <span class="cart-addons-title">Thêm nhanh phụ kiện</span>
+            <div class="cart-addons-pills" id="cartAddonsPills"></div>
+          </div>
 
           <div class="cart-note-box">
             <label for="cartGlobalNote">Ghi chú đơn hàng (giờ nhận, địa chỉ giao, viết thiệp...)</label>

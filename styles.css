@@ -686,6 +686,213 @@ input {
   color: var(--text-muted);
 }
 
+.subgroup-block {
+  margin-bottom: 30px;
+}
+
+.subgroup-block:last-child {
+  margin-bottom: 0;
+}
+
+.subgroup-heading {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.subgroup-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-soft);
+}
+
+/* Card Size Option Pills */
+.card-options-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 12px;
+}
+
+.card-opt-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background-color: var(--bg-page);
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.card-opt-pill:hover {
+  border-color: var(--brand-berry);
+  color: var(--brand-berry);
+}
+
+.card-opt-pill.active {
+  background-color: var(--brand-berry);
+  border-color: var(--brand-berry);
+  color: #ffffff;
+}
+
+/* Accessories Strip */
+.accessories-strip {
+  margin-top: 48px;
+  padding: 26px 28px;
+  border-radius: 26px;
+  background-color: var(--bg-blush);
+  border: 1px solid var(--border-soft);
+}
+
+.accessories-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.accessories-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--text-main);
+}
+
+.accessories-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.accessories-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.accessory-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #ecd0d9;
+  background-color: #ffffff;
+  color: var(--text-main);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.accessory-chip span.acc-price {
+  color: var(--brand-berry);
+  font-weight: 700;
+}
+
+.accessory-chip:hover {
+  border-color: var(--brand-berry);
+  background-color: var(--brand-berry);
+  color: #ffffff;
+}
+
+.accessory-chip:hover span.acc-price {
+  color: var(--brand-pink);
+}
+
+/* Modal Option Selector */
+.modal-options-wrap {
+  margin-bottom: 16px;
+}
+
+.modal-options-label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+
+.modal-options-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.modal-opt-btn {
+  padding: 7px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background-color: #ffffff;
+  color: var(--text-main);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.modal-opt-btn:hover {
+  border-color: var(--brand-berry);
+}
+
+.modal-opt-btn.active {
+  background-color: var(--brand-berry);
+  border-color: var(--brand-berry);
+  color: #ffffff;
+}
+
+/* Cart Addons */
+.cart-addons-box {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-soft);
+}
+
+.cart-addons-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+
+.cart-addons-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cart-addon-pill {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #eed2db;
+  background-color: var(--bg-blush);
+  color: var(--brand-berry);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.cart-addon-pill:hover {
+  background-color: var(--brand-berry);
+  border-color: var(--brand-berry);
+  color: #ffffff;
+}
+
 .boutique-card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
