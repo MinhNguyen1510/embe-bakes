@@ -350,10 +350,10 @@ input {
 
 .arch-img-frame {
   overflow: hidden;
-  border-radius: 180px 180px 24px 24px;
+  border-radius: 28px;
   border: 5px solid #ffffff;
   box-shadow: var(--shadow-soft);
-  background-color: #f4e6ea;
+  background-color: #fdf2f5;
 }
 
 .arch-side .arch-img-frame {
@@ -361,8 +361,8 @@ input {
 }
 
 .arch-center .arch-img-frame {
-  aspect-ratio: 4 / 4.2;
-  border-radius: 220px 220px 28px 28px;
+  aspect-ratio: 4 / 4.6;
+  border-radius: 32px;
 }
 
 .arch-img-frame img {
@@ -919,17 +919,17 @@ input {
 
 .boutique-card-img {
   position: relative;
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 1 / 1;
   border-radius: 18px;
   overflow: hidden;
-  background-color: var(--bg-blush);
+  background-color: #fdf4f6;
   margin-bottom: 14px;
 }
 
 .boutique-card-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.45s ease;
 }
 
@@ -1331,14 +1331,18 @@ input {
 }
 
 .modal-img-wrap {
-  background-color: var(--bg-blush);
+  background-color: #fdf4f6;
   min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .modal-img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  max-height: 460px;
+  object-fit: contain;
 }
 
 .modal-details {
