@@ -353,6 +353,7 @@
   function renderProductCard(item) {
     const selectedOpt = getSelectedOption(item);
     const activeIdx = state.selectedCardOptIdx[item.id] || 0;
+    const cardImage = selectedOpt.image || item.image;
     const badgeHtml = item.badge
       ? `<span class="floating-badge badge-${item.badge}">${item.badgeLabel}</span>`
       : "";
@@ -379,7 +380,7 @@
       <article class="boutique-card" data-product-id="${item.id}" tabindex="0" role="button" aria-label="Xem chi tiết ${item.name}">
         <div class="boutique-card-img">
           ${badgeHtml}
-          <img src="${item.image}" alt="${item.name}" loading="lazy" />
+          <img src="${cardImage}" alt="${item.name}" data-img-for="${item.id}" loading="lazy" />
         </div>
         <div class="boutique-card-body">
           <h3 class="boutique-card-name">${item.name}</h3>
@@ -489,6 +490,10 @@
           });
           const priceEl = card.querySelector(`[data-price-for="${pid}"]`);
           if (priceEl && opt) priceEl.textContent = formatVnd(opt.price);
+          const imgEl = card.querySelector(`[data-img-for="${pid}"]`);
+          if (imgEl && opt) {
+            imgEl.src = opt.image || res.product.image;
+          }
         }
       });
     });
@@ -505,7 +510,7 @@
           name: res.product.name,
           variant: opt.label,
           price: opt.price,
-          image: res.product.image,
+          image: opt.image || res.product.image,
           qty: 1,
         });
       });
@@ -533,6 +538,7 @@
       state.selectedProduct.options[state.selectedModalOptIdx] ||
       state.selectedProduct.options[0];
     const qty = parseInt(modalQty.value, 10) || 1;
+    modalImg.src = opt.image || state.selectedProduct.image;
     modalVariant.textContent =
       (state.selectedProduct.subgroup ? `${state.selectedProduct.subgroup} · ` : "") +
       opt.label;
@@ -702,7 +708,7 @@
         name: state.selectedProduct.name,
         variant: opt.label,
         price: opt.price,
-        image: state.selectedProduct.image,
+        image: opt.image || state.selectedProduct.image,
         qty,
         note,
       });

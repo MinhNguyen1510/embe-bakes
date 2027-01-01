@@ -59,14 +59,14 @@ window.MENU_CATEGORIES = [
         name: "Original Burnt Cheesecake",
         badge: "best",
         badgeLabel: "BEST SELLER",
-        image: "assets/images/products/bc-original.jpg",
+        image: "assets/images/products/bc-original-8cm.jpg",
         description:
           "Bánh phô mai nướng kiểu Basque với lớp mặt cháy caramel đặc trưng, bên trong mềm mịn, béo ngậy và có vị chua nhẹ từ cream cheese.",
         options: [
-          { label: "8cm", price: 39000 },
-          { label: "10cm", price: 75000 },
-          { label: "12cm", price: 129000 },
-          { label: "14cm", price: 159000 },
+          { label: "8cm", price: 39000, image: "assets/images/products/bc-original-8cm.jpg" },
+          { label: "10cm", price: 75000, image: "assets/images/products/bc-original-8cm.jpg" },
+          { label: "12cm", price: 129000, image: "assets/images/products/bc-original-8cm.jpg" },
+          { label: "14cm", price: 159000, image: "assets/images/products/bc-original-8cm.jpg" },
         ],
       },
       {
@@ -75,14 +75,14 @@ window.MENU_CATEGORIES = [
         name: "Socola Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-oreo-10cm.jpg",
+        image: "assets/images/products/bc-socola-8cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, phủ thêm sốt chocolate và bánh Oreo, mang đến hương vị ngọt ngào, đậm đà hơn.",
         options: [
-          { label: "8cm", price: 45000 },
-          { label: "10cm", price: 81000 },
-          { label: "12cm", price: 144000 },
-          { label: "14cm", price: 174000 },
+          { label: "8cm", price: 45000, image: "assets/images/products/bc-socola-8cm.jpg" },
+          { label: "10cm", price: 80000, image: "assets/images/products/bc-socola-8cm.jpg" },
+          { label: "12cm", price: 140000, image: "assets/images/products/bc-socola-8cm.jpg" },
+          { label: "14cm", price: 170000, image: "assets/images/products/bc-socola-8cm.jpg" },
         ],
       },
       {
@@ -91,14 +91,14 @@ window.MENU_CATEGORIES = [
         name: "Oreo Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-oreo.jpg",
+        image: "assets/images/products/bc-oreo-8cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, trang trí cùng vụn bánh Oreo và dâu tây tươi, kết hợp giữa vị béo nhẹ, chocolate và chua ngọt tự nhiên.",
         options: [
-          { label: "8cm", price: 45000 },
-          { label: "10cm", price: 81000 },
-          { label: "12cm", price: 144000 },
-          { label: "14cm", price: 174000 },
+          { label: "8cm", price: 45000, image: "assets/images/products/bc-oreo-8cm.jpg" },
+          { label: "10cm", price: 80000, image: "assets/images/products/bc-oreo-10cm.jpg" },
+          { label: "12cm", price: 140000, image: "assets/images/products/bc-oreo-12cm.jpg" },
+          { label: "14cm", price: 170000, image: "assets/images/products/bc-oreo-14cm.jpg" },
         ],
       },
       {
@@ -107,14 +107,14 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Burnt Cheesecake",
         badge: "best",
         badgeLabel: "BEST SELLER",
-        image: "assets/images/products/bc-strawberry.jpg",
+        image: "assets/images/products/bc-strawberry-8cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, phủ mứt dâu và trang trí cùng dâu tây tươi, mang hương vị chua ngọt hài hòa.",
         options: [
-          { label: "8cm", price: 45000 },
-          { label: "10cm", price: 81000 },
-          { label: "12cm", price: 144000 },
-          { label: "14cm", price: 174000 },
+          { label: "8cm", price: 45000, image: "assets/images/products/bc-strawberry-8cm.jpg" },
+          { label: "10cm", price: 80000, image: "assets/images/products/bc-strawberry-10cm.jpg" },
+          { label: "12cm", price: 140000, image: "assets/images/products/bc-strawberry-12cm.jpg" },
+          { label: "14cm", price: 170000, image: "assets/images/products/bc-strawberry-14cm.jpg" },
         ],
       },
       {
@@ -123,13 +123,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Ring Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry-ring.jpg",
+        image: "assets/images/products/bc-strawberry-ring-12cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, trang trí với một vòng kem whipping, mứt dâu và dâu tây tươi, tạo vẻ ngoài nhẹ nhàng, xinh xắn.",
         options: [
-          { label: "10cm", price: 91000 },
-          { label: "12cm", price: 164000 },
-          { label: "14cm", price: 194000 },
+          { label: "10cm", price: 99000, image: "assets/images/products/bc-strawberry-ring-12cm.jpg" },
+          { label: "12cm", price: 155000, image: "assets/images/products/bc-strawberry-ring-12cm.jpg" },
+          { label: "14cm", price: 185000, image: "assets/images/products/bc-strawberry-ring-14cm.jpg" },
         ],
       },
       {
@@ -138,13 +138,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Garden Burnt Cheesecake",
         badge: "new",
         badgeLabel: "HOT",
-        image: "assets/images/products/bc-strawberry-garden.jpg",
+        image: "assets/images/products/bc-strawberry-garden-12cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, phủ mứt dâu và dâu tây tươi cắt đôi kín mặt bánh, nổi bật với vẻ ngoài đầy đặn và bắt mắt.",
         options: [
-          { label: "10cm", price: 101000 },
-          { label: "12cm", price: 174000 },
-          { label: "14cm", price: 214000 },
+          { label: "10cm", price: 100000, image: "assets/images/products/bc-strawberry-garden-12cm.jpg" },
+          { label: "12cm", price: 170000, image: "assets/images/products/bc-strawberry-garden-12cm.jpg" },
+          { label: "14cm", price: 210000, image: "assets/images/products/bc-strawberry-garden-14cm.jpg" },
         ],
       },
       {
@@ -153,13 +153,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Cloud Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry-ring.jpg",
+        image: "assets/images/products/bc-strawberry-cloud-12cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, phủ một lớp kem whipping mềm mịn trên mặt bánh, kết hợp cùng mứt dâu và dâu tây tươi.",
         options: [
-          { label: "10cm", price: 96000 },
-          { label: "12cm", price: 159000 },
-          { label: "14cm", price: 189000 },
+          { label: "10cm", price: 99000, image: "assets/images/products/bc-strawberry-cloud-12cm.jpg" },
+          { label: "12cm", price: 159000, image: "assets/images/products/bc-strawberry-cloud-12cm.jpg" },
+          { label: "14cm", price: 189000, image: "assets/images/products/bc-strawberry-cloud-14cm.jpg" },
         ],
       },
       {
@@ -168,13 +168,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Dice Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry.jpg",
+        image: "assets/images/products/bc-strawberry-dice-14cm.jpg",
         description:
           "Burnt cheesecake nguyên bản, phủ mứt dâu và dâu tây tươi cắt hạt lựu, tạo điểm nhấn nhỏ xinh với vị chua ngọt tươi mát.",
         options: [
-          { label: "10cm", price: 86000 },
-          { label: "12cm", price: 140000 },
-          { label: "14cm", price: 170000 },
+          { label: "10cm", price: 85000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
+          { label: "12cm", price: 145000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
+          { label: "14cm", price: 175000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
         ],
       },
 
@@ -185,13 +185,13 @@ window.MENU_CATEGORIES = [
         name: "Brownie Burnt Cheesecake",
         badge: "best",
         badgeLabel: "SIGNATURE",
-        image: "assets/images/products/bc-brownie.jpg",
+        image: "assets/images/products/bc-brownie-10cm.jpg",
         description:
           "Bánh phô mai nướng kết hợp cùng brownie chocolate, mang hương vị chocolate đậm đà, kết cấu mềm ẩm và béo mịn.",
         options: [
-          { label: "10cm", price: 89000 },
-          { label: "12cm", price: 149000 },
-          { label: "14cm", price: 199000 },
+          { label: "10cm", price: 85000, image: "assets/images/products/bc-brownie-10cm.jpg" },
+          { label: "12cm", price: 149000, image: "assets/images/products/bc-brownie-10cm.jpg" },
+          { label: "14cm", price: 179000, image: "assets/images/products/bc-brownie-10cm.jpg" },
         ],
       },
       {
@@ -200,13 +200,13 @@ window.MENU_CATEGORIES = [
         name: "Socola Brownie Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-brownie.jpg",
+        image: "assets/images/products/bc-brownie-10cm.jpg",
         description:
           "Cốt brownie burnt cheesecake đậm vị chocolate, phủ thêm sốt chocolate và bánh Oreo giòn thơm.",
         options: [
-          { label: "10cm", price: 95000 },
-          { label: "12cm", price: 164000 },
-          { label: "14cm", price: 214000 },
+          { label: "10cm", price: 90000, image: "assets/images/products/bc-brownie-10cm.jpg" },
+          { label: "12cm", price: 160000, image: "assets/images/products/bc-brownie-10cm.jpg" },
+          { label: "14cm", price: 190000, image: "assets/images/products/bc-brownie-10cm.jpg" },
         ],
       },
       {
@@ -219,9 +219,9 @@ window.MENU_CATEGORIES = [
         description:
           "Cốt brownie burnt cheesecake béo mịn kết hợp vụn bánh Oreo và dâu tây tươi chua ngọt cân vị.",
         options: [
-          { label: "10cm", price: 95000 },
-          { label: "12cm", price: 164000 },
-          { label: "14cm", price: 214000 },
+          { label: "10cm", price: 90000, image: "assets/images/products/bc-oreo-10cm.jpg" },
+          { label: "12cm", price: 160000, image: "assets/images/products/bc-oreo-12cm.jpg" },
+          { label: "14cm", price: 190000, image: "assets/images/products/bc-oreo-14cm.jpg" },
         ],
       },
       {
@@ -230,13 +230,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Brownie Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry.jpg",
+        image: "assets/images/products/bc-strawberry-10cm.jpg",
         description:
           "Cốt brownie burnt cheesecake kết hợp mứt dâu và dâu tây tươi, hài hòa giữa vị đắng nhẹ của chocolate và vị chua ngọt của dâu.",
         options: [
-          { label: "10cm", price: 95000 },
-          { label: "12cm", price: 164000 },
-          { label: "14cm", price: 214000 },
+          { label: "10cm", price: 90000, image: "assets/images/products/bc-strawberry-10cm.jpg" },
+          { label: "12cm", price: 160000, image: "assets/images/products/bc-strawberry-12cm.jpg" },
+          { label: "14cm", price: 190000, image: "assets/images/products/bc-strawberry-14cm.jpg" },
         ],
       },
       {
@@ -245,13 +245,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Ring Brownie Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry-ring.jpg",
+        image: "assets/images/products/bc-strawberry-ring-12cm.jpg",
         description:
           "Brownie burnt cheesecake trang trí vòng kem whipping mềm nhẹ, mứt dâu và dâu tây tươi xinh xắn.",
         options: [
-          { label: "10cm", price: 105000 },
-          { label: "12cm", price: 179000 },
-          { label: "14cm", price: 229000 },
+          { label: "10cm", price: 109000, image: "assets/images/products/bc-strawberry-ring-12cm.jpg" },
+          { label: "12cm", price: 175000, image: "assets/images/products/bc-strawberry-ring-12cm.jpg" },
+          { label: "14cm", price: 205000, image: "assets/images/products/bc-strawberry-ring-14cm.jpg" },
         ],
       },
       {
@@ -260,13 +260,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Garden Brownie Burnt Cheesecake",
         badge: "new",
         badgeLabel: "HOT",
-        image: "assets/images/products/bc-strawberry-garden.jpg",
+        image: "assets/images/products/bc-strawberry-garden-12cm.jpg",
         description:
           "Brownie burnt cheesecake phủ mứt dâu và dâu tây tươi cắt đôi kín mặt bánh, đầy đặn và nổi bật cho tiệc sinh nhật.",
         options: [
-          { label: "10cm", price: 115000 },
-          { label: "12cm", price: 194000 },
-          { label: "14cm", price: 254000 },
+          { label: "10cm", price: 110000, image: "assets/images/products/bc-strawberry-garden-12cm.jpg" },
+          { label: "12cm", price: 190000, image: "assets/images/products/bc-strawberry-garden-12cm.jpg" },
+          { label: "14cm", price: 230000, image: "assets/images/products/bc-strawberry-garden-14cm.jpg" },
         ],
       },
       {
@@ -275,13 +275,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Cloud Brownie Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry-ring.jpg",
+        image: "assets/images/products/bc-strawberry-cloud-12cm.jpg",
         description:
           "Brownie burnt cheesecake phủ lớp kem whipping mềm mịn trên mặt bánh, kết hợp mứt dâu và dâu tây tươi.",
         options: [
-          { label: "10cm", price: 110000 },
-          { label: "12cm", price: 179000 },
-          { label: "14cm", price: 229000 },
+          { label: "10cm", price: 109000, image: "assets/images/products/bc-strawberry-cloud-12cm.jpg" },
+          { label: "12cm", price: 179000, image: "assets/images/products/bc-strawberry-cloud-12cm.jpg" },
+          { label: "14cm", price: 209000, image: "assets/images/products/bc-strawberry-cloud-14cm.jpg" },
         ],
       },
       {
@@ -290,13 +290,13 @@ window.MENU_CATEGORIES = [
         name: "Strawberry Dice Brownie Burnt Cheesecake",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/products/bc-strawberry.jpg",
+        image: "assets/images/products/bc-strawberry-dice-14cm.jpg",
         description:
           "Brownie burnt cheesecake phủ mứt dâu và dâu tây tươi cắt hạt lựu tươi mát, hài hòa với cốt brownie đậm vị.",
         options: [
-          { label: "10cm", price: 100000 },
-          { label: "12cm", price: 169000 },
-          { label: "14cm", price: 219000 },
+          { label: "10cm", price: 95000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
+          { label: "12cm", price: 165000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
+          { label: "14cm", price: 195000, image: "assets/images/products/bc-strawberry-dice-14cm.jpg" },
         ],
       },
 
@@ -307,13 +307,13 @@ window.MENU_CATEGORIES = [
         name: "Tiramisu Burnt Cheesecake",
         badge: "new",
         badgeLabel: "SPECIAL",
-        image: "assets/images/products/bc-tiramisu.jpg",
+        image: "assets/images/products/bc-tiramisu-10cm.jpg",
         description:
           "Sự kết hợp đặc biệt giữa cốt burnt cheesecake mềm mịn cùng lớp kem tiramisu thơm mùi cà phê và cacao đắng dịu.",
         options: [
-          { label: "10cm", price: 99000 },
-          { label: "12cm", price: 189000 },
-          { label: "14cm", price: 259000 },
+          { label: "10cm", price: 95000, image: "assets/images/products/bc-tiramisu-10cm.jpg" },
+          { label: "12cm", price: 189000, image: "assets/images/products/bc-tiramisu-12cm.jpg" },
+          { label: "14cm", price: 259000, image: "assets/images/products/bc-tiramisu-14cm.jpg" },
         ],
       },
     ],
@@ -330,14 +330,14 @@ window.MENU_CATEGORIES = [
         name: "Classic Tiramisu (Hộp)",
         badge: "best",
         badgeLabel: "BEST SELLER",
-        image: "assets/images/tiramisu-classic.jpg",
+        image: "assets/images/products/tira-classic-70g.jpg",
         description:
           "Tiramisu vị truyền thống với lớp kem mascarpone béo mịn, bánh thấm cà phê đậm đà và bột cacao thơm dịu.",
         options: [
-          { label: "70g", price: 35000 },
-          { label: "110g", price: 50000 },
-          { label: "200g", price: 90000 },
-          { label: "500g", price: 90000 },
+          { label: "70g", price: 35000, image: "assets/images/products/tira-classic-70g.jpg" },
+          { label: "110g", price: 50000, image: "assets/images/products/tira-classic-70g.jpg" },
+          { label: "200g", price: 90000, image: "assets/images/products/tira-classic-200g.jpg" },
+          { label: "500g", price: 239000, image: "assets/images/products/tira-classic-500g.jpg" },
         ],
       },
       {
@@ -346,14 +346,14 @@ window.MENU_CATEGORIES = [
         name: "Matcha Tiramisu (Hộp)",
         badge: "new",
         badgeLabel: "NEW",
-        image: "assets/images/tiramisu-matcha.jpg",
+        image: "assets/images/products/tira-matcha-70g.jpg",
         description:
           "Tiramisu trà xanh matcha thơm dịu, vị chát nhẹ cân bằng hoàn hảo với lớp kem mascarpone mềm mịn.",
         options: [
-          { label: "70g", price: 39000 },
-          { label: "110g", price: 55000 },
-          { label: "200g", price: 95000 },
-          { label: "500g", price: 90000 },
+          { label: "70g", price: 39000, image: "assets/images/products/tira-matcha-70g.jpg" },
+          { label: "110g", price: 55000, image: "assets/images/products/tira-matcha-70g.jpg" },
+          { label: "200g", price: 95000, image: "assets/images/products/tira-matcha-200g.jpg" },
+          { label: "500g", price: 249000, image: "assets/images/products/tira-matcha-200g.jpg" },
         ],
       },
       {
@@ -362,13 +362,13 @@ window.MENU_CATEGORIES = [
         name: "Classic Birthday Tiramisu",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/tiramisu-classic.jpg",
+        image: "assets/images/products/tira-classic-500g.jpg",
         description:
           "Phiên bản Tiramisu ổ tròn cho tiệc sinh nhật, mềm mướt thơm mùi cà phê và cacao truyền thống.",
         options: [
-          { label: "10cm", price: 35000 },
-          { label: "12cm", price: 50000 },
-          { label: "14cm", price: 90000 },
+          { label: "10cm", price: 179000, image: "assets/images/products/tira-classic-500g.jpg" },
+          { label: "12cm", price: 219000, image: "assets/images/products/tira-classic-500g.jpg" },
+          { label: "14cm", price: 249000, image: "assets/images/products/tira-classic-500g.jpg" },
         ],
       },
       {
@@ -377,13 +377,13 @@ window.MENU_CATEGORIES = [
         name: "Matcha Birthday Tiramisu",
         badge: null,
         badgeLabel: "",
-        image: "assets/images/tiramisu-matcha.jpg",
+        image: "assets/images/products/tira-matcha-200g.jpg",
         description:
           "Phiên bản Tiramisu trà xanh ổ tròn dành cho sinh nhật, phủ lớp bột matcha xanh mướt thanh mát.",
         options: [
-          { label: "10cm", price: 39000 },
-          { label: "12cm", price: 55000 },
-          { label: "14cm", price: 95000 },
+          { label: "10cm", price: 189000, image: "assets/images/products/tira-matcha-200g.jpg" },
+          { label: "12cm", price: 229000, image: "assets/images/products/tira-matcha-200g.jpg" },
+          { label: "14cm", price: 259000, image: "assets/images/products/tira-matcha-200g.jpg" },
         ],
       },
     ],
